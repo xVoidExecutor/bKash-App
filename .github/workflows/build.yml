@@ -1,4 +1,4 @@
-name: Build Android APK
+name: Deploy to ${{ Build Android Apk }} by @${{ github.mizan }}
 
 on:
   push:
